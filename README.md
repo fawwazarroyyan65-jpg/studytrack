@@ -32,7 +32,7 @@ Aplikasi web sederhana untuk mencatat tugas sekolah, memantau progres belajar le
 
 ## Link Demo & Presentasi
 ![Tampilan Utama](docs/screenshot.png)
-- **Website Online:** [Link Vercel/Netlify Kamu](URL-DEPLOY)
+- **Website Online:** [https://studytrack-1m2w35k0d-fawwazarroyyan65-6151s-projects.vercel.app/](URL-DEPLOY)
 - **Slide Presentasi:** [Link Slide Kamu](URL-ATAU-PATH-SLIDE)
 - **Video Demo:** [Link Rekaman Jam.dev](URL-JAM)
 
